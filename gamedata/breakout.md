@@ -11,7 +11,7 @@ Deep_q_rl 100% clean | verified SHAs - In Progress
 |theano   |**_ccbe857087_**bdb69a6c420a833f11b273577008bb|clean|
 |ale      |**_46662abfe9_**89601eed6acd83362924742f04f95f|clean|
 
-![](../gamedata/images/breakout-deepqrl-Nature-clean2.png)
+[[images/breakout-deepqrl-Nature-clean2.png]]
 
 Deep_q_rl - In Progress
 ---
@@ -23,7 +23,7 @@ Deep_q_rl - In Progress
 |others|installed with pip - dep_script.sh|?|
 
 
-![](../gamedata/images/breakout-deepqrl-Nature-clean1.png)
+[[images/breakout-deepqrl-Nature-clean1.png]]
 
 Deep_q_rl + logging - Finished
 ---
@@ -36,8 +36,8 @@ Deep_q_rl + logging - Finished
 |theano   |? conda v0.7|clean|
 |ale      |? latest|clean|
 
-![](../gamedata/images/breakout-deepqrl-Nature-2a.png)
-![](../gamedata/images/breakout-deepqrl-Nature-2b.png)
+[[images/breakout-deepqrl-Nature-2a.png]]
+[[images/breakout-deepqrl-Nature-2b.png]]
 
 Deepmind (LUA) - In Progress
 ---
@@ -45,7 +45,7 @@ Deepmind (LUA) - In Progress
 
 ||SHAs|changes|
 |---|---|---|
-|dqn|**_f62b0b92a2_**29a1fba19e5c5816c48de265d2cd33|+logging<br> cloned from: https://github.com/soumith/deepmind-atari|
+|dqn|?|+logging<br> cloned from: https://github.com/soumith/deepmind-atari|
 
-![](../gamedata/images/breakout-deepmind-Nature-a.png)
-![](../gamedata/images/breakout-deepmind-Nature-b.png)
+[[images/breakout-deepmind-Nature-a.png]]
+[[images/breakout-deepmind-Nature-b.png]]
