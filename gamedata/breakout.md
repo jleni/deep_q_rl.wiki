@@ -23,7 +23,7 @@ Deep_q_rl - In Progress
 |others|installed with pip - dep_script.sh|?|
 
 
-[[images/breakout-deepqrl-Nature-clean1.png=250px]]
+[[images/breakout-deepqrl-Nature-clean1.png =250px]]
 
 Deep_q_rl + logging - Finished
 ---
