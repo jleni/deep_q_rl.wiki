@@ -13,6 +13,38 @@ Deep\_q\_rl 100% | verified SHAs - _In Progress_
 
 [[images/breakout-deepqrl-Nature-clean2.png]]
 
+Deepmind (LUA) - In Progress
+---
+``` ./run_gpu ```
+
+||SHAs|changes|
+|---|---|---|
+|dqn|?|+logging<br> cloned from: https://github.com/soumith/deepmind-atari|
+
+[[images/breakout-deepmind-Nature-a.png]]
+[[images/breakout-deepmind-Nature-b.png]]
+[[images/breakout-deepmind-Nature-c.png]]
+
+<br>
+<br>
+
+--------
+
+OLD
+----
+
+Deep\_q\_rl - _Cancelled_
+---
+``` ./run_nature.py ```
+
+| |SHAs|changes|
+|---|---|---|
+|deep\_q\_rl|**_b56bfb2523_**20302f498a5b88ad95b55ad1b73e53|clean|
+|others|installed with pip - dep_script.sh|clean|
+
+
+[[images/breakout-deepqrl-Nature-clean1.png]]
+
 Deep\_q\_rl  + logging - Finished
 ---
 ``` ./run_nature.py ```
@@ -27,28 +59,3 @@ Deep\_q\_rl  + logging - Finished
 [[images/breakout-deepqrl-Nature-2a.png]]
 [[images/breakout-deepqrl-Nature-2b.png]]
 [[images/breakout-deepqrl-Nature-2c.png]]
-
-Deepmind (LUA) - In Progress
----
-``` ./run_gpu ```
-
-||SHAs|changes|
-|---|---|---|
-|dqn|?|+logging<br> cloned from: https://github.com/soumith/deepmind-atari|
-
-[[images/breakout-deepmind-Nature-a.png]]
-[[images/breakout-deepmind-Nature-b.png]]
-[[images/breakout-deepmind-Nature-c.png]]
-
---------
-Deep\_q\_rl - _Cancelled_
----
-``` ./run_nature.py ```
-
-| |SHAs|changes|
-|---|---|---|
-|deep\_q\_rl|**_b56bfb2523_**20302f498a5b88ad95b55ad1b73e53|clean|
-|others|installed with pip - dep_script.sh|clean|
-
-
-[[images/breakout-deepqrl-Nature-clean1.png]]
