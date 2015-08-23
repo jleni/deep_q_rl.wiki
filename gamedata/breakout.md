@@ -13,9 +13,9 @@ Deep\_q\_rl 100% | verified SHAs - _In Progress_
 
 [[images/breakout-deepqrl-Nature-clean2.png]]
 
-[[PKL epoch 25 |pkl/breakout/network_file_25.pkl]]
-[[PKL epoch 40 |pkl/breakout/network_file_40.pkl]]
-[[PKL epoch 156 |pkl/breakout/network_file_156.pkl]]
+[[PKL epoch 25 |pkl/breakout/network_file_25.pkl]]<br>
+[[PKL epoch 40 |pkl/breakout/network_file_40.pkl]]<br>
+[[PKL epoch 156 |pkl/breakout/network_file_156.pkl]]<br>
 
 Deepmind (LUA) - In Progress
 ---
