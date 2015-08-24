@@ -22,7 +22,7 @@ Deep\_q\_rl | verified SHAs - _Running_
 |deep_q_rl|**_f6e701bd69_**5e82c13ac7bfd8a2db35a439f1535f|clean|
 |lasagne  |**_47deb46c3f_**14ccae2e022c3e44ac94e3135e9bc2|clean|
 |theano   |**_ccbe857087_**bdb69a6c420a833f11b273577008bb|clean|
-|ale      |**_46662abfe9_**89601eed6acd83362924742f04f95f|clean|
+|ale      |**_94bb102ad1_**a95a04f6e7db8bd3dd2cc7e431d427|clean|
 
 [[images/breakout/f6e701bd69/Nature.png]]
 
