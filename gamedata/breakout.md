@@ -1,7 +1,4 @@
 # Breakout (deep\_q\_rl vs deepmind)
-I stopped running deep\_q\_rl as the differences were already clear.
-
-Nevertheless, I will keep running Deepmind to completion so there is a full run available for benchmarking purposes.
 
 Deepmind (LUA) - _Running_
 ---
