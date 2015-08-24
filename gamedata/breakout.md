@@ -1,6 +1,9 @@
 # Breakout
+I stopped running deep\_q\_rl as the differences were already clear.
 
-Deep\_q\_rl 100% | verified SHAs - _In Progress_
+Nevertheless, I will keep running Deepmind to completion so there is a full run available for benchmarking purposes.
+
+Deep\_q\_rl 100% | verified SHAs - _Stopped_
 ---
 ``` ./run_nature.py ```
 
